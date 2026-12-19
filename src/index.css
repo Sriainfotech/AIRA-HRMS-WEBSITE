@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-navy-900 text-white font-sans antialiased;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-brand-blue text-white font-semibold text-sm transition-all duration-200 hover:bg-blue-600 hover:shadow-lg hover:shadow-brand-blue/25 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-white/20 text-white font-semibold text-sm transition-all duration-200 hover:bg-white/10 hover:border-white/40 active:scale-95;
+  }
+
+  .btn-outline-cyan {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-brand-cyan/40 text-brand-cyan font-semibold text-sm transition-all duration-200 hover:bg-brand-cyan/10 hover:border-brand-cyan active:scale-95;
+  }
+
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+
+  .container-max {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-brand-cyan to-brand-purple bg-clip-text text-transparent;
+  }
+
+  .card-glass {
+    @apply bg-white/5 border border-white/10 rounded-2xl backdrop-blur-sm;
+  }
+
+  .section-label {
+    @apply inline-block text-xs font-semibold tracking-widest uppercase text-brand-cyan mb-3;
+  }
+
+  .section-heading {
+    @apply text-3xl sm:text-4xl font-bold text-white leading-tight;
+  }
+
+  .section-subheading {
+    @apply text-lg text-slate-400 leading-relaxed;
+  }
+
+  .legal-prose {
+    @apply text-slate-300 leading-relaxed;
+  }
+
+  .legal-prose h2 {
+    @apply text-xl font-bold text-white mt-10 mb-4 pb-2 border-b border-white/10;
+  }
+
+  .legal-prose h3 {
+    @apply text-base font-semibold text-brand-cyan mt-6 mb-2;
+  }
+
+  .legal-prose p {
+    @apply mb-4;
+  }
+
+  .legal-prose ul {
+    @apply list-disc list-inside mb-4 space-y-1 ml-2;
+  }
+
+  .legal-prose li {
+    @apply text-slate-300;
+  }
+
+  .legal-prose strong {
+    @apply text-white font-semibold;
+  }
+
+  .legal-prose a {
+    @apply text-brand-cyan underline underline-offset-2 hover:text-brand-cyan-light;
+  }
+}
+
+/* Subtle grid background pattern */
+.bg-grid {
+  background-image: linear-gradient(rgba(36, 84, 216, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(36, 84, 216, 0.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* Gradient orb */
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.15;
+  pointer-events: none;
+}
